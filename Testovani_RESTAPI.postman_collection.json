@@ -1,0 +1,1713 @@
+{
+  "info": {
+    "_postman_id": "c071b334-9209-4f0b-9342-5065e50d8cfb",
+    "name": "Testovani_RESTAPI",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "53456852",
+    "_collection_link": "https://go.postman.co/collection/53456852-c071b334-9209-4f0b-9342-5065e50d8cfb?source=collection_link"
+  },
+  "item": [
+    {
+      "name": "01_login",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiI5IiwiZXhwIjoxNzgxNDY3NTkzfQ.KBHg1CIAdL7vi3w3eV72VVp7ATZlS1nQeR-MMEQ0cy4",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n  \"login\": \"testing_academy_2026_03_26_3\",\r\n  \"password\": \"WPrEmzjP9p1rDzCS\"\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "https://test-app.engeto.cz/login",
+          "protocol": "https",
+          "host": [
+            "test-app",
+            "engeto",
+            "cz"
+          ],
+          "path": [
+            "login"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "02_spatne_login",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n  \"login\": \"testing_academy_2026_03_26_4\",\r\n  \"password\": \"WPrEmzjP9p1rDzCS\"\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "https://test-app.engeto.cz/login",
+          "protocol": "https",
+          "host": [
+            "test-app",
+            "engeto",
+            "cz"
+          ],
+          "path": [
+            "login"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "03_vyhledani_studenta_c.4",
+      "protocolProfileBehavior": {
+        "disableBodyPruning": true
+      },
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiI5IiwiZXhwIjoxNzgxNDY3NDAzfQ.ZSsH3CMKXVVIQwNJXylmsGmzYTjWXgbEjiV5Thb_2L0",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "GET",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "https://test-app.engeto.cz/students/4",
+          "protocol": "https",
+          "host": [
+            "test-app",
+            "engeto",
+            "cz"
+          ],
+          "path": [
+            "students",
+            "4"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "04_vyhledani_studenta_c.-30",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiI5IiwiZXhwIjoxNzgxNDY3NTkzfQ.KBHg1CIAdL7vi3w3eV72VVp7ATZlS1nQeR-MMEQ0cy4",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "https://test-app.engeto.cz/students/-30",
+          "protocol": "https",
+          "host": [
+            "test-app",
+            "engeto",
+            "cz"
+          ],
+          "path": [
+            "students",
+            "-30"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "05_vyhledani_studenta_c.0",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiI5IiwiZXhwIjoxNzgxNDY3NTkzfQ.KBHg1CIAdL7vi3w3eV72VVp7ATZlS1nQeR-MMEQ0cy4",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "https://test-app.engeto.cz/students/0",
+          "protocol": "https",
+          "host": [
+            "test-app",
+            "engeto",
+            "cz"
+          ],
+          "path": [
+            "students",
+            "0"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "06_vyhledani_studenta_c.2000",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiI5IiwiZXhwIjoxNzgxNDY3NTkzfQ.KBHg1CIAdL7vi3w3eV72VVp7ATZlS1nQeR-MMEQ0cy4",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "https://test-app.engeto.cz/students/2000",
+          "protocol": "https",
+          "host": [
+            "test-app",
+            "engeto",
+            "cz"
+          ],
+          "path": [
+            "students",
+            "2000"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "07_vyhledani_studenta_c.1,5",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiI5IiwiZXhwIjoxNzgxNDY3NTkzfQ.KBHg1CIAdL7vi3w3eV72VVp7ATZlS1nQeR-MMEQ0cy4",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "https://test-app.engeto.cz/students/1,5",
+          "protocol": "https",
+          "host": [
+            "test-app",
+            "engeto",
+            "cz"
+          ],
+          "path": [
+            "students",
+            "1,5"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "08_vyhledani_studenta_bez_overeni",
+      "request": {
+        "auth": {
+          "type": "noauth"
+        },
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "https://test-app.engeto.cz/students/4",
+          "protocol": "https",
+          "host": [
+            "test-app",
+            "engeto",
+            "cz"
+          ],
+          "path": [
+            "students",
+            "4"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "nov_kontakt_id_201",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiI5IiwiZXhwIjoxNzgxNDY3NTkzfQ.KBHg1CIAdL7vi3w3eV72VVp7ATZlS1nQeR-MMEQ0cy4",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n  \"firstName\": \"blm\",\r\n  \"lastName\": \"blm\",\r\n  \"email\": \"zkouska.dalsi@muj.cz\",\r\n  \"isEuCitizen\": true,\r\n  \"zipCode\": \"50601\",\r\n  \"numberOfFailedStudies\": 0\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "https://test-app.engeto.cz/students/",
+          "protocol": "https",
+          "host": [
+            "test-app",
+            "engeto",
+            "cz"
+          ],
+          "path": [
+            "students",
+            ""
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "nov_kontakt_id_202",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiI5IiwiZXhwIjoxNzgxNDY3NTkzfQ.KBHg1CIAdL7vi3w3eV72VVp7ATZlS1nQeR-MMEQ0cy4",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n  \"firstName\": \"nutnut\",\r\n  \"lastName\": \"nuuut\",\r\n  \"email\": \"zkouska.dalsi@nut.cz\",\r\n  \"isEuCitizen\": true,\r\n  \"zipCode\": \"50601\",\r\n  \"numberOfFailedStudies\": 0\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "https://test-app.engeto.cz/students/",
+          "protocol": "https",
+          "host": [
+            "test-app",
+            "engeto",
+            "cz"
+          ],
+          "path": [
+            "students",
+            ""
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "nov_kontakt_id_200",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiI5IiwiZXhwIjoxNzgxNDY3NTkzfQ.KBHg1CIAdL7vi3w3eV72VVp7ATZlS1nQeR-MMEQ0cy4",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n  \"firstName\": \"Zkouška\",\r\n  \"lastName\": \"Další\",\r\n  \"email\": \"zkouska.dalsi@seznam.cz\",\r\n  \"isEuCitizen\": true,\r\n  \"zipCode\": \"50601\",\r\n  \"numberOfFailedStudies\": 0\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "https://test-app.engeto.cz/students/",
+          "protocol": "https",
+          "host": [
+            "test-app",
+            "engeto",
+            "cz"
+          ],
+          "path": [
+            "students",
+            ""
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "nov_kontakt_id_198",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiI5IiwiZXhwIjoxNzgxNDY3NTkzfQ.KBHg1CIAdL7vi3w3eV72VVp7ATZlS1nQeR-MMEQ0cy4",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n  \"firstName\": \"František\",\r\n  \"lastName\": \"Martínek\",\r\n  \"email\": \"fr.mar@seznam.cz\",\r\n  \"isEuCitizen\": true,\r\n  \"zipCode\": \"50601\",\r\n  \"numberOfFailedStudies\": 0\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "https://test-app.engeto.cz/students/",
+          "protocol": "https",
+          "host": [
+            "test-app",
+            "engeto",
+            "cz"
+          ],
+          "path": [
+            "students",
+            ""
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "09_zmena_lastName",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiI5IiwiZXhwIjoxNzgxNDY3NTkzfQ.KBHg1CIAdL7vi3w3eV72VVp7ATZlS1nQeR-MMEQ0cy4",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "PUT",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n\r\n    \"lastName\": \"Martínková\"\r\n\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "https://test-app.engeto.cz/students/198",
+          "protocol": "https",
+          "host": [
+            "test-app",
+            "engeto",
+            "cz"
+          ],
+          "path": [
+            "students",
+            "198"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "10_zmena_email",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiI5IiwiZXhwIjoxNzgxNDY3NTkzfQ.KBHg1CIAdL7vi3w3eV72VVp7ATZlS1nQeR-MMEQ0cy4",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "PUT",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{ \"email\": \"fr.mar@seznam.cz\"}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "https://test-app.engeto.cz/students/198",
+          "protocol": "https",
+          "host": [
+            "test-app",
+            "engeto",
+            "cz"
+          ],
+          "path": [
+            "students",
+            "198"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "11_zmena_emailu_spatnyformat",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiI5IiwiZXhwIjoxNzgxNDY3NTkzfQ.KBHg1CIAdL7vi3w3eV72VVp7ATZlS1nQeR-MMEQ0cy4",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "PUT",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{ \"email\": \"fr.marseznam.cz\"}"
+        },
+        "url": {
+          "raw": "https://test-app.engeto.cz/students/198",
+          "protocol": "https",
+          "host": [
+            "test-app",
+            "engeto",
+            "cz"
+          ],
+          "path": [
+            "students",
+            "198"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "12_zmena_isEuCitizen",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiI5IiwiZXhwIjoxNzgxNDY3NTkzfQ.KBHg1CIAdL7vi3w3eV72VVp7ATZlS1nQeR-MMEQ0cy4",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "PUT",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n \"isEuCitizen\": false\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "https://test-app.engeto.cz/students/198",
+          "protocol": "https",
+          "host": [
+            "test-app",
+            "engeto",
+            "cz"
+          ],
+          "path": [
+            "students",
+            "198"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "13_zmena_formatu_isEuCitizen",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiI5IiwiZXhwIjoxNzgxNDY3NTkzfQ.KBHg1CIAdL7vi3w3eV72VVp7ATZlS1nQeR-MMEQ0cy4",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "PUT",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{ \"isEuCitizen\": \"ano\"}\r\n",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "https://test-app.engeto.cz/students/198",
+          "protocol": "https",
+          "host": [
+            "test-app",
+            "engeto",
+            "cz"
+          ],
+          "path": [
+            "students",
+            "198"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "14_zmena_vice_parametru",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiI5IiwiZXhwIjoxNzgxNDY3NTkzfQ.KBHg1CIAdL7vi3w3eV72VVp7ATZlS1nQeR-MMEQ0cy4",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "PUT",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n\r\n    \"firstName\": \"František\",\r\n    \"lastName\": \"Martínkk\",\r\n    \"email\": \"fr.mar@moje.cz\",\r\n    \"isEuCitizen\": true,\r\n    \"numberOfFailedStudies\": 0\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "https://test-app.engeto.cz/students/198",
+          "protocol": "https",
+          "host": [
+            "test-app",
+            "engeto",
+            "cz"
+          ],
+          "path": [
+            "students",
+            "198"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "15_zmena_bezautorizace",
+      "request": {
+        "method": "PUT",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n\r\n    \"lastName\": \"Holá\"\r\n\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "https://test-app.engeto.cz/students/198",
+          "protocol": "https",
+          "host": [
+            "test-app",
+            "engeto",
+            "cz"
+          ],
+          "path": [
+            "students",
+            "198"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "16_specialni_znaky",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiI5IiwiZXhwIjoxNzgxNDY3NTkzfQ.KBHg1CIAdL7vi3w3eV72VVp7ATZlS1nQeR-MMEQ0cy4",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "PUT",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n\r\n    \"firstName\": \"?:_!/(\",\r\n    \"lastName\": \"?:_!/(\"\r\n  \r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "https://test-app.engeto.cz/students/200",
+          "protocol": "https",
+          "host": [
+            "test-app",
+            "engeto",
+            "cz"
+          ],
+          "path": [
+            "students",
+            "200"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "17_stejny_email",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiI5IiwiZXhwIjoxNzgxNTI3MTUyfQ.2YlNg2CMp6je3RgkxT1GRClW1Objrbs8OqAK3QQqN5A",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "PUT",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n\r\n    \"email\": \"fr.mar@seznam.cz\"\r\n\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "https://test-app.engeto.cz/students/202",
+          "protocol": "https",
+          "host": [
+            "test-app",
+            "engeto",
+            "cz"
+          ],
+          "path": [
+            "students",
+            "202"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "18_nov_student_176",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiI5IiwiZXhwIjoxNzgxNTI3MTUyfQ.2YlNg2CMp6je3RgkxT1GRClW1Objrbs8OqAK3QQqN5A",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n  \"firstName\": \"Zuzana\",\r\n  \"lastName\": \"Holá\",\r\n  \"email\": \"ho.zu@sezn.cz\",\r\n  \"isEuCitizen\": true,\r\n  \"zipCode\": \"50601\",\r\n  \"numberOfFailedStudies\": 0\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "https://test-app.engeto.cz/students/",
+          "protocol": "https",
+          "host": [
+            "test-app",
+            "engeto",
+            "cz"
+          ],
+          "path": [
+            "students",
+            ""
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "19_nov_student_bez_autorizace",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n  \"firstName\": \"Eva\",\r\n  \"lastName\": \"Malá\",\r\n  \"email\": \"ev.mal@sez.cz\",\r\n  \"isEuCitizen\": true,\r\n  \"zipCode\": \"string\",\r\n  \"numberOfFailedStudies\": 0\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "https://test-app.engeto.cz/students/",
+          "protocol": "https",
+          "host": [
+            "test-app",
+            "engeto",
+            "cz"
+          ],
+          "path": [
+            "students",
+            ""
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "20_prazdny_zaznam",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiI5IiwiZXhwIjoxNzgxNTI3MTUyfQ.2YlNg2CMp6je3RgkxT1GRClW1Objrbs8OqAK3QQqN5A",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n  \"firstName\": \"\",\r\n  \"lastName\": \"\",\r\n  \"email\": \"\",\r\n  \"isEuCitizen\": true,\r\n  \"zipCode\": \"\",\r\n  \"numberOfFailedStudies\": 0\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "https://test-app.engeto.cz/students/",
+          "protocol": "https",
+          "host": [
+            "test-app",
+            "engeto",
+            "cz"
+          ],
+          "path": [
+            "students",
+            ""
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "21_duplikat",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiI5IiwiZXhwIjoxNzgxNTI3MTUyfQ.2YlNg2CMp6je3RgkxT1GRClW1Objrbs8OqAK3QQqN5A",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n  \"firstName\": \"Petr\",\r\n  \"lastName\": \"Novák\",\r\n  \"email\": \"petr.novacek@seznam.cz\",\r\n  \"isEuCitizen\": true,\r\n  \"zipCode\": \"\",\r\n  \"numberOfFailedStudies\": 0\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "https://test-app.engeto.cz/students/",
+          "protocol": "https",
+          "host": [
+            "test-app",
+            "engeto",
+            "cz"
+          ],
+          "path": [
+            "students",
+            ""
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "22_znaky_jmeno",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiI5IiwiZXhwIjoxNzgxNTI3MTUyfQ.2YlNg2CMp6je3RgkxT1GRClW1Objrbs8OqAK3QQqN5A",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n  \"firstName\": \"Ev@!\",\r\n  \"lastName\": \"Malinka\",\r\n  \"email\": \"Eva@malimnka.cz\",\r\n  \"isEuCitizen\": true,\r\n  \"zipCode\": \"\",\r\n  \"numberOfFailedStudies\": 0\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "https://test-app.engeto.cz/students/",
+          "protocol": "https",
+          "host": [
+            "test-app",
+            "engeto",
+            "cz"
+          ],
+          "path": [
+            "students",
+            ""
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "23_prazdene_prijmeni",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiI5IiwiZXhwIjoxNzgxMTgzNTUzfQ.jpLZISIUe-x2fnI_ko4faUK2PLjIHv9VWXe-qZPpZFE",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n  \"firstName\": \"Evinka\",\r\n  \"lastName\": \"\",\r\n  \"email\": \"evink@malinka.cz\",\r\n  \"isEuCitizen\": true,\r\n  \"zipCode\": \"\",\r\n  \"numberOfFailedStudies\": 0\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "https://test-app.engeto.cz/students/",
+          "protocol": "https",
+          "host": [
+            "test-app",
+            "engeto",
+            "cz"
+          ],
+          "path": [
+            "students",
+            ""
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "24_stejne_jmeno_prijmeni",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiI5IiwiZXhwIjoxNzgxNTI3MTUyfQ.2YlNg2CMp6je3RgkxT1GRClW1Objrbs8OqAK3QQqN5A",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n  \"firstName\": \"Eva\",\r\n  \"lastName\": \"Velká\",\r\n  \"email\": \"\",\r\n  \"isEuCitizen\": true,\r\n  \"zipCode\": \"string\",\r\n  \"numberOfFailedStudies\": 0\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "https://test-app.engeto.cz/students/",
+          "protocol": "https",
+          "host": [
+            "test-app",
+            "engeto",
+            "cz"
+          ],
+          "path": [
+            "students",
+            ""
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "25_duplicitni_e-mail",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiI5IiwiZXhwIjoxNzgxNTI3MTUyfQ.2YlNg2CMp6je3RgkxT1GRClW1Objrbs8OqAK3QQqN5A",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n  \"firstName\": \"Evička\",\r\n  \"lastName\": \"Big\",\r\n  \"email\": \"eva.velkaa@gmail.com\",\r\n  \"isEuCitizen\": true,\r\n  \"zipCode\": \"string\",\r\n  \"numberOfFailedStudies\": 0\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "https://test-app.engeto.cz/students/",
+          "protocol": "https",
+          "host": [
+            "test-app",
+            "engeto",
+            "cz"
+          ],
+          "path": [
+            "students",
+            ""
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "26_dve_jmena",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiI5IiwiZXhwIjoxNzgxMTgzNTUzfQ.jpLZISIUe-x2fnI_ko4faUK2PLjIHv9VWXe-qZPpZFE",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n  \"firstName\": \"Jane Pequeňo\",\r\n  \"lastName\": \"Mallova\",\r\n  \"email\": \"jana.mallova@gmail.com\",\r\n  \"isEuCitizen\": true,\r\n  \"zipCode\": \"string\",\r\n  \"numberOfFailedStudies\": 0\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "https://test-app.engeto.cz/students/",
+          "protocol": "https",
+          "host": [
+            "test-app",
+            "engeto",
+            "cz"
+          ],
+          "path": [
+            "students",
+            ""
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "27_dlouhy_retezec",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiI5IiwiZXhwIjoxNzgxMjcwMjk2fQ.ubO11TwwTgoX1MPHBY63oSHqOi7AtzMOV1a4382tphM",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    \"firstName\": \"Jaaaaaanaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa\",\r\n    \"lastName\": \"MALLOVA\",\r\n    \"email\": \"jana.mallova@seznammm.com\",\r\n    \"isEuCitizen\": true,\r\n    \"numberOfFailedStudies\": 0\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "https://test-app.engeto.cz/students/",
+          "protocol": "https",
+          "host": [
+            "test-app",
+            "engeto",
+            "cz"
+          ],
+          "path": [
+            "students",
+            ""
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "28_spatny_format_emailu",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiI5IiwiZXhwIjoxNzgxMTgzNTUzfQ.jpLZISIUe-x2fnI_ko4faUK2PLjIHv9VWXe-qZPpZFE",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    \"id\": 184,\r\n    \"firstName\": \"Jan\",\r\n    \"lastName\": \"MALLOVA\",\r\n    \"email\": \"jana.mallova@seznamcz\",\r\n    \"isEuCitizen\": true,\r\n    \"numberOfFailedStudies\": 0\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "https://test-app.engeto.cz/students/",
+          "protocol": "https",
+          "host": [
+            "test-app",
+            "engeto",
+            "cz"
+          ],
+          "path": [
+            "students",
+            ""
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "29_spatny_format_emailu_bez_@",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiI5IiwiZXhwIjoxNzgxMTgzNTUzfQ.jpLZISIUe-x2fnI_ko4faUK2PLjIHv9VWXe-qZPpZFE",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    \"id\": 184,\r\n    \"firstName\": \"Jan\",\r\n    \"lastName\": \"MALLOVA\",\r\n    \"email\": \"jana.mallovaseznamcz\",\r\n    \"isEuCitizen\": true,\r\n    \"numberOfFailedStudies\": 0\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "https://test-app.engeto.cz/students/",
+          "protocol": "https",
+          "host": [
+            "test-app",
+            "engeto",
+            "cz"
+          ],
+          "path": [
+            "students",
+            ""
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "30_specialni_znaky",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiI5IiwiZXhwIjoxNzgxMjcwMzA3fQ.2d-67b6a3f8ZK9JeTpvMdxVJQySRBOBOpR1c18s8sBk",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n  \"firstName\": \"?**><÷×?\",\r\n  \"lastName\": \"??>$ß÷×<>$*#\",\r\n  \"email\": \"#$ß*>??\",\r\n  \"isEuCitizen\": true,\r\n  \"zipCode\": \"??\",\r\n  \"numberOfFailedStudies\": 0\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "https://test-app.engeto.cz/students/",
+          "protocol": "https",
+          "host": [
+            "test-app",
+            "engeto",
+            "cz"
+          ],
+          "path": [
+            "students",
+            ""
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "nov_kontakt_id_211",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiI5IiwiZXhwIjoxNzgxNTI3MTUyfQ.2YlNg2CMp6je3RgkxT1GRClW1Objrbs8OqAK3QQqN5A",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n  \"firstName\": \"Monika\",\r\n  \"lastName\": \"Nová\",\r\n  \"email\": \"mon@novakova.cz\",\r\n  \"isEuCitizen\": true,\r\n  \"zipCode\": \"string\",\r\n  \"numberOfFailedStudies\": 0\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "https://test-app.engeto.cz/students/",
+          "protocol": "https",
+          "host": [
+            "test-app",
+            "engeto",
+            "cz"
+          ],
+          "path": [
+            "students",
+            ""
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "31_smazat_kontakt_211",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiI5IiwiZXhwIjoxNzgxNTI3MTUyfQ.2YlNg2CMp6je3RgkxT1GRClW1Objrbs8OqAK3QQqN5A",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "DELETE",
+        "header": [],
+        "url": {
+          "raw": "https://test-app.engeto.cz/students/211",
+          "protocol": "https",
+          "host": [
+            "test-app",
+            "engeto",
+            "cz"
+          ],
+          "path": [
+            "students",
+            "211"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "nov_kontakt_id_212",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiI5IiwiZXhwIjoxNzgxNTI3MTUyfQ.2YlNg2CMp6je3RgkxT1GRClW1Objrbs8OqAK3QQqN5A",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n  \"firstName\": \"Monča\",\r\n  \"lastName\": \"Nová\",\r\n  \"email\": \"monca@nova.cz\",\r\n  \"isEuCitizen\": true,\r\n  \"zipCode\": \"string\",\r\n  \"numberOfFailedStudies\": 0\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "https://test-app.engeto.cz/students/",
+          "protocol": "https",
+          "host": [
+            "test-app",
+            "engeto",
+            "cz"
+          ],
+          "path": [
+            "students",
+            ""
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "32_smazani_bez_autorizace",
+      "request": {
+        "auth": {
+          "type": "noauth"
+        },
+        "method": "DELETE",
+        "header": [],
+        "url": {
+          "raw": "https://test-app.engeto.cz/students/212",
+          "protocol": "https",
+          "host": [
+            "test-app",
+            "engeto",
+            "cz"
+          ],
+          "path": [
+            "students",
+            "212"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "nov_kontakt_id_218",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiI5IiwiZXhwIjoxNzgxNTI3MTUyfQ.2YlNg2CMp6je3RgkxT1GRClW1Objrbs8OqAK3QQqN5A",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n  \"firstName\": \"Monča\",\r\n  \"lastName\": \"Nová\",\r\n  \"email\": \"monn@novaaa.cz\",\r\n  \"isEuCitizen\": true,\r\n  \"zipCode\": \"string\",\r\n  \"numberOfFailedStudies\": 0\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "https://test-app.engeto.cz/students/",
+          "protocol": "https",
+          "host": [
+            "test-app",
+            "engeto",
+            "cz"
+          ],
+          "path": [
+            "students",
+            ""
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "33_zmena_neexistujiciho_studenta",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiI5IiwiZXhwIjoxNzgxNTI3MTUyfQ.2YlNg2CMp6je3RgkxT1GRClW1Objrbs8OqAK3QQqN5A",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "PUT",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    \"firstName\": \"Amali\",\r\n    \"lastName\": \"Bohdana\",\r\n    \"email\": \"Amali@bohdana.cz\",\r\n    \"isEuCitizen\": false,\r\n    \"numberOfFailedStudies\": 68\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "https://test-app.engeto.cz/students/500",
+          "protocol": "https",
+          "host": [
+            "test-app",
+            "engeto",
+            "cz"
+          ],
+          "path": [
+            "students",
+            "500"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "nov_kontakt_id_215",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiI5IiwiZXhwIjoxNzgxNTI3MTUyfQ.2YlNg2CMp6je3RgkxT1GRClW1Objrbs8OqAK3QQqN5A",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n  \"firstName\": \"Moje\",\r\n  \"lastName\": \"Jmeno\",\r\n  \"email\": \"mojejmeno@jmeno.cz\",\r\n  \"isEuCitizen\": true,\r\n  \"zipCode\": \"string\",\r\n  \"numberOfFailedStudies\": 0\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "https://test-app.engeto.cz/students/",
+          "protocol": "https",
+          "host": [
+            "test-app",
+            "engeto",
+            "cz"
+          ],
+          "path": [
+            "students",
+            ""
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "nov_kontakt_id_216",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiI5IiwiZXhwIjoxNzgxNTI3MTUyfQ.2YlNg2CMp6je3RgkxT1GRClW1Objrbs8OqAK3QQqN5A",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n  \"firstName\": \"Blekota\",\r\n  \"lastName\": \"Mekota\",\r\n  \"email\": \"blekota@mekota.cz\",\r\n  \"isEuCitizen\": true,\r\n  \"zipCode\": \"string\",\r\n  \"numberOfFailedStudies\": 0\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "https://test-app.engeto.cz/students/",
+          "protocol": "https",
+          "host": [
+            "test-app",
+            "engeto",
+            "cz"
+          ],
+          "path": [
+            "students",
+            ""
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "nov_kontakt_id_217",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiI5IiwiZXhwIjoxNzgxNTI3MTUyfQ.2YlNg2CMp6je3RgkxT1GRClW1Objrbs8OqAK3QQqN5A",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n  \"firstName\": \"Kiwi\",\r\n  \"lastName\": \"Zeland\",\r\n  \"email\": \"Kiwi@zeland.cz\",\r\n  \"isEuCitizen\": true,\r\n  \"zipCode\": \"string\",\r\n  \"numberOfFailedStudies\": 0\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "https://test-app.engeto.cz/students/",
+          "protocol": "https",
+          "host": [
+            "test-app",
+            "engeto",
+            "cz"
+          ],
+          "path": [
+            "students",
+            ""
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "34_duplicita",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiI5IiwiZXhwIjoxNzgxNTI3MTUyfQ.2YlNg2CMp6je3RgkxT1GRClW1Objrbs8OqAK3QQqN5A",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "PUT",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n  \"firstName\": \"Blekota\",\r\n  \"lastName\": \"Mekota\",\r\n  \"email\": \"blekota@mekota.cz\",\r\n  \"isEuCitizen\": true,\r\n  \"zipCode\": \"string\",\r\n  \"numberOfFailedStudies\": 0\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "https://test-app.engeto.cz/students/217",
+          "protocol": "https",
+          "host": [
+            "test-app",
+            "engeto",
+            "cz"
+          ],
+          "path": [
+            "students",
+            "217"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "35_neexistujici_zaznam",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiI5IiwiZXhwIjoxNzgyNTQ2Mzg3fQ.fJ5zEMzJ_y76IdakaQaRcYD6kPoPQjp_Az3vtOQkz30",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "DELETE",
+        "header": [],
+        "url": {
+          "raw": "https://test-app.engeto.cz/students/2111",
+          "protocol": "https",
+          "host": [
+            "test-app",
+            "engeto",
+            "cz"
+          ],
+          "path": [
+            "students",
+            "2111"
+          ]
+        }
+      },
+      "response": []
+    }
+  ],
+  "variable": [
+    {
+      "key": "json_web_token_0imo",
+      "secret": true
+    },
+    {
+      "key": "supabase_service_role_api_key_0hzq",
+      "secret": true
+    },
+    {
+      "key": "auth_secret_0zze",
+      "secret": true
+    },
+    {
+      "key": "supabase_service_role_api_key_1096",
+      "secret": true
+    },
+    {
+      "key": "json_web_token_1096",
+      "secret": true
+    }
+  ]
+}
